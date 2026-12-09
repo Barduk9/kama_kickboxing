@@ -1,0 +1,91 @@
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  body {
+    cursor: none;
+  }
+
+  a,
+  button,
+  input,
+  textarea {
+    cursor: none;
+  }
+}
+
+.pointer-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+  pointer-events: none;
+  width: 40px;
+  height: 40px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 1px solid var(--text-color);
+  opacity: 0;
+  transition:
+    opacity 0.15s ease,
+    width 0.2s ease,
+    height 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.pointer-cursor::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--button-color);
+  transform: translate(-50%, -50%);
+}
+
+.pointer-cursor--visible {
+  opacity: 1;
+}
+
+.pointer-cursor--hover {
+  width: 54px;
+  height: 54px;
+  background-color: rgb(178 13 34 / 12%);
+}
+
+.pointer-cursor--image {
+  width: 88px;
+  height: 88px;
+  border-color: var(--text-color);
+  background-color: rgb(242 240 236 / 18%);
+}
+
+.pointer-cursor--explore {
+  width: 120px;
+  height: 120px;
+  border-color: transparent;
+  background-color: var(--button-color);
+}
+
+.pointer-cursor--explore::before {
+  content: "EXPLORE";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--text-color);
+  font-family: var(--font-manrope);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.pointer-cursor--explore::after {
+  display: none;
+}
+
+@media (hover: none) {
+  .pointer-cursor {
+    display: none;
+  }
+}
