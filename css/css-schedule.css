@@ -167,7 +167,7 @@
   }
 
   .schedule__session {
-    grid-template-columns: clamp(6.5rem, 28vw, 9rem) minmax(0, 1fr);
+    grid-template-columns: clamp(6.5rem, 35vw, 10rem) minmax(0, 1fr);
     grid-template-rows: auto auto;
     min-height: 9rem;
     padding: var(--space-4);
@@ -181,7 +181,7 @@
 
   .schedule__session-time {
     align-self: end;
-    font-size: clamp(2.75rem, 15vw, 4.5rem);
+    font-size: clamp(2.4rem, 8vw, 4.5rem);
   }
 
   .schedule__session-info {

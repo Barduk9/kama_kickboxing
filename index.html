@@ -15,7 +15,7 @@
     <meta name="author" content="Kama Kickboxing" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#090909" />
-    <title>Kama Kickboxing Nijmegen | Fight Culture</title>
+    <title data-i18n="meta.title">Kama Kickboxing Nijmegen | Fight Culture</title>
     <link rel="icon" type="image/png" href="assets/images/logo-image.png" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Kama Kickboxing" />
@@ -69,6 +69,7 @@
           class="header__menu-toggle"
           type="button"
           aria-label="Open menu"
+          data-i18n-aria="header.openMenu"
           aria-expanded="false"
           aria-controls="header-menu"
         >
@@ -78,23 +79,67 @@
         </button>
         <ul class="header__menu" id="header-menu">
           <li>
-            <a class="header__link" href="#home">Home</a>
+            <a class="header__link" href="#home" data-i18n="header.home"
+              >Home</a
+            >
           </li>
           <li>
-            <a class="header__link" href="#club">Club</a>
+            <a class="header__link" href="#club" data-i18n="header.club"
+              >Club</a
+            >
           </li>
           <li>
-            <a class="header__link" href="#coach">Coach</a>
+            <a class="header__link" href="#coach" data-i18n="header.coach"
+              >Coach</a
+            >
           </li>
           <li>
-            <a class="header__link" href="#schedule">Schedule</a>
+            <a
+              class="header__link"
+              href="#schedule"
+              data-i18n="header.schedule"
+              >Schedule</a
+            >
           </li>
           <li>
-            <a class="header__link" href="#contact">Contact</a>
+            <a
+              class="header__link"
+              href="#contact"
+              data-i18n="header.contact"
+              >Contact</a
+            >
+          </li>
+          <li class="header__language" aria-label="Language" data-i18n-aria="header.language">
+            <button
+              class="header__language-button header__language-button--current"
+              type="button"
+              data-language="en"
+              aria-pressed="true"
+            >
+              EN
+            </button>
+            <span aria-hidden="true">/</span>
+            <button
+              class="header__language-button"
+              type="button"
+              data-language="nl"
+              aria-pressed="false"
+            >
+              NL
+            </button>
+            <span aria-hidden="true">/</span>
+            <button
+              class="header__language-button"
+              type="button"
+              data-language="uk"
+              aria-pressed="false"
+            >
+              UA
+            </button>
           </li>
         </ul>
         <a class="header__cta" href="#contact">
-          Join the Club
+          <span data-i18n="header.join">Join the Club</span>
         </a>
       </nav>
     </header>
@@ -119,70 +164,106 @@
               <span class="hero__title">KAMA</span>
               <span class="hero__title-stack">
                 <span class="hero__outline-title">FIGHT</span>
-                <span class="hero__accent-title">CULTURE<span>.</span></span>
+                <span class="hero__accent-title"
+                  >CULTURE<span>.</span></span
+                >
               </span>
             </h1>
             <div class="hero__supporting-content">
               <div class="hero__copy">
-                <p class="hero__tagline">Discipline over everything.</p>
-                <p class="hero__description">
+                <p class="hero__tagline" data-i18n="hero.tagline">
+                  Discipline over everything.
+                </p>
+                <p class="hero__description" data-i18n="hero.description">
                   Build strength. Develop discipline. Become better.
                 </p>
               </div>
               <div class="hero__details">
-                <p class="hero__location">
+                <p class="hero__location" data-i18n-html="hero.location">
                   <span>KAMA</span> Kickboxing — Nijmegen, <span>NL</span>
                 </p>
                 <div class="hero__actions">
-                  <a class="hero__action-button" href="#contact">
+                  <a
+                    class="hero__action-button"
+                    href="#contact"
+                    data-i18n="hero.start"
+                  >
                     Start Training
                   </a>
-                  <a class="hero__action-button" href="#club">
+                  <a
+                    class="hero__action-button"
+                    href="#club"
+                    data-i18n="hero.discover"
+                  >
                     Discover The Club
                   </a>
                 </div>
               </div>
             </div>
           </section>
-          <section class="values-marquee" aria-label="Kama Kickboxing values">
+          <section
+            class="values-marquee"
+            aria-label="Kama Kickboxing values"
+            data-i18n-aria="marquee.values"
+          >
             <div class="values-marquee__row">
               <div class="values-marquee__track" data-direction="left">
                 <div class="values-marquee__group">
-                  <span class="values-marquee__word">Precision</span>
+                  <span
+                    class="values-marquee__word"
+                    data-i18n="marquee.precision"
+                    >Precision</span
+                  >
                   <span
                     class="values-marquee__diamond"
                     aria-hidden="true"
                   ></span>
                   <span
                     class="values-marquee__word values-marquee__word--outline"
+                    data-i18n="marquee.fightCulture"
                     >Fight Culture</span
                   >
                   <span
                     class="values-marquee__diamond"
                     aria-hidden="true"
                   ></span>
-                  <span class="values-marquee__word">Technique</span>
+                  <span
+                    class="values-marquee__word"
+                    data-i18n="marquee.technique"
+                    >Technique</span
+                  >
                   <span
                     class="values-marquee__diamond"
                     aria-hidden="true"
                   ></span>
                   <span
                     class="values-marquee__word values-marquee__word--outline"
+                    data-i18n="marquee.kickboxing"
                     >Kickboxing</span
                   >
                 </div>
                 <div class="values-marquee__group" aria-hidden="true">
-                  <span class="values-marquee__word">Precision</span>
+                  <span
+                    class="values-marquee__word"
+                    data-i18n="marquee.precision"
+                    >Precision</span
+                  >
                   <span class="values-marquee__diamond"></span>
                   <span
                     class="values-marquee__word values-marquee__word--outline"
+                    data-i18n="marquee.fightCulture"
                     >Fight Culture</span
                   >
                   <span class="values-marquee__diamond"></span>
-                  <span class="values-marquee__word">Technique</span>
+                  <span
+                    class="values-marquee__word"
+                    data-i18n="marquee.technique"
+                    >Technique</span
+                  >
                   <span class="values-marquee__diamond"></span>
                   <span
                     class="values-marquee__word values-marquee__word--outline"
+                    data-i18n="marquee.kickboxing"
                     >Kickboxing</span
                   >
                 </div>
@@ -193,41 +274,61 @@
                 <div class="values-marquee__group">
                   <span
                     class="values-marquee__word values-marquee__word--outline"
+                    data-i18n="marquee.kamaNijmegen"
                     >Kama Nijmegen</span
                   >
                   <span
                     class="values-marquee__diamond"
                     aria-hidden="true"
                   ></span>
-                  <span class="values-marquee__word">Nijmegen</span>
+                  <span
+                    class="values-marquee__word"
+                    data-i18n="marquee.nijmegen"
+                    >Nijmegen</span
+                  >
                   <span
                     class="values-marquee__diamond"
                     aria-hidden="true"
                   ></span>
                   <span
                     class="values-marquee__word values-marquee__word--outline"
+                    data-i18n="marquee.respect"
                     >Respect</span
                   >
                   <span
                     class="values-marquee__diamond"
                     aria-hidden="true"
                   ></span>
-                  <span class="values-marquee__word">Discipline</span>
+                  <span
+                    class="values-marquee__word"
+                    data-i18n="marquee.discipline"
+                    >Discipline</span
+                  >
                 </div>
                 <div class="values-marquee__group" aria-hidden="true">
                   <span
                     class="values-marquee__word values-marquee__word--outline"
+                    data-i18n="marquee.kamaNijmegen"
                     >Kama Nijmegen</span
                   >
                   <span class="values-marquee__diamond"></span>
-                  <span class="values-marquee__word">Nijmegen</span>
+                  <span
+                    class="values-marquee__word"
+                    data-i18n="marquee.nijmegen"
+                    >Nijmegen</span
+                  >
                   <span class="values-marquee__diamond"></span>
                   <span
                     class="values-marquee__word values-marquee__word--outline"
+                    data-i18n="marquee.respect"
                     >Respect</span
                   >
                   <span class="values-marquee__diamond"></span>
-                  <span class="values-marquee__word">Discipline</span>
+                  <span
+                    class="values-marquee__word"
+                    data-i18n="marquee.discipline"
+                    >Discipline</span
+                  >
                 </div>
               </div>
             </div>
@@ -236,12 +337,18 @@
             <p class="club__eyebrow">
               <span class="club__eyebrow-line" aria-hidden="true"></span>
               <span class="club__eyebrow-number">(01)</span>
-              <span class="club__eyebrow-title">THE CLUB</span>
+              <span class="club__eyebrow-title" data-i18n="club.eyebrow"
+                >THE CLUB</span
+              >
             </p>
             <h2 id="club-heading" class="club__heading">
-              <span class="club__title">More than</span>
+              <span class="club__title" data-i18n="club.moreThan"
+                >More than</span
+              >
               <span class="club__title-stack">
-                <span class="club__accent-title"
+                <span
+                  class="club__accent-title"
+                  data-i18n-html="club.justSport"
                   >just a sport<span>.</span></span
                 >
               </span>
@@ -251,13 +358,17 @@
                 class="club__image"
                 src="assets/images/philosophy-image.jpg"
                 alt="Kickboxer training in a gym"
+                data-i18n-alt="club.imageAlt"
                 width="4240"
                 height="2832"
                 loading="lazy"
                 decoding="async"
               />
               <div class="club__content">
-                <p class="club__description">
+                <p
+                  class="club__description"
+                  data-i18n-html="club.description"
+                >
                   <span>K</span>ickboxing is not just about fighting. It is
                   about discipline, confidence, respect and becoming stronger
                   every single day.
@@ -265,29 +376,57 @@
                 <ul class="club__list">
                   <li class="club__list-item">
                     <span class="club__list-number">01</span>
-                    <span class="club__list-item-title">Discipline</span>
-                    <p class="club__list-item-description">
+                    <span
+                      class="club__list-item-title"
+                      data-i18n="club.discipline"
+                      >Discipline</span
+                    >
+                    <p
+                      class="club__list-item-description"
+                      data-i18n="club.disciplineDescription"
+                    >
                       Show up. Put in the rounds. Repeat.
                     </p>
                   </li>
                   <li class="club__list-item">
                     <span class="club__list-number">02</span>
-                    <span class="club__list-item-title">Respect</span>
-                    <p class="club__list-item-description">
+                    <span
+                      class="club__list-item-title"
+                      data-i18n="club.respect"
+                      >Respect</span
+                    >
+                    <p
+                      class="club__list-item-description"
+                      data-i18n="club.respectDescription"
+                    >
                       For your coach, your partner and yourself.
                     </p>
                   </li>
                   <li class="club__list-item">
                     <span class="club__list-number">03</span>
-                    <span class="club__list-item-title">Confidence</span>
-                    <p class="club__list-item-description">
+                    <span
+                      class="club__list-item-title"
+                      data-i18n="club.confidence"
+                      >Confidence</span
+                    >
+                    <p
+                      class="club__list-item-description"
+                      data-i18n="club.confidenceDescription"
+                    >
                       Earned on the mat, carried everywhere.
                     </p>
                   </li>
                   <li class="club__list-item">
                     <span class="club__list-number">04</span>
-                    <span class="club__list-item-title">Growth</span>
-                    <p class="club__list-item-description">
+                    <span
+                      class="club__list-item-title"
+                      data-i18n="club.growth"
+                      >Growth</span
+                    >
+                    <p
+                      class="club__list-item-description"
+                      data-i18n="club.growthDescription"
+                    >
                       Better than yesterday — every session.
                     </p>
                   </li>
@@ -303,17 +442,28 @@
             <p class="training__eyebrow">
               <span class="training__eyebrow-line" aria-hidden="true"></span>
               <span class="training__eyebrow-number">(02)</span>
-              <span class="training__eyebrow-title">TRAINING</span>
+              <span
+                class="training__eyebrow-title"
+                data-i18n="training.eyebrow"
+                >TRAINING</span
+              >
             </p>
             <h2 id="training-heading" class="training__heading">
-              <span class="training__title">Find your</span>
+              <span class="training__title" data-i18n="training.findYour"
+                >Find your</span
+              >
               <span class="training__title-stack">
-                <span class="training__accent-title"
+                <span
+                  class="training__accent-title"
+                  data-i18n-html="training.strength"
                   >strength<span>.</span></span
                 >
               </span>
             </h2>
-            <p class="training__description">
+            <p
+              class="training__description"
+              data-i18n="training.description"
+            >
               Three ways in. One standard: show up, work hard and respect the
               people you train with.
             </p>
@@ -327,6 +477,7 @@
                   class="training__card-image"
                   src="assets/images/clickerhappy-boxing-555735.jpg"
                   alt="Two kickboxers in a ring"
+                  data-i18n-alt="training.kickboxingImageAlt"
                   width="3116"
                   height="3255"
                   loading="lazy"
@@ -348,16 +499,26 @@
                       </span>
                     </div>
                     <div class="training__card-info">
-                      <p class="training__card-category">All levels</p>
+                      <p
+                        class="training__card-category"
+                        data-i18n="training.allLevels"
+                      >
+                        All levels
+                      </p>
                       <h3
                         id="training-kickboxing-title"
                         class="training__card-title"
                       >
-                        Kickboxing
+                        <span data-i18n="training.kickboxingTitle"
+                          >Kickboxing</span
+                        >
                       </h3>
                       <div class="training__card-details">
                         <div class="training__card-details-inner">
-                          <p class="training__card-description">
+                          <p
+                            class="training__card-description"
+                            data-i18n="training.kickboxingDescription"
+                          >
                             Build your technique through focused rounds that
                             develop combinations, footwork, defence and
                             conditioning.
@@ -365,11 +526,16 @@
                           <ul
                             class="training__card-tags"
                             aria-label="Kickboxing training focus"
+                            data-i18n-aria="training.kickboxingFocus"
                           >
-                            <li>Technique</li>
-                            <li>Combinations</li>
-                            <li>Footwork</li>
-                            <li>Conditioning</li>
+                            <li data-i18n="training.technique">Technique</li>
+                            <li data-i18n="training.combinations">
+                              Combinations
+                            </li>
+                            <li data-i18n="training.footwork">Footwork</li>
+                            <li data-i18n="training.conditioning">
+                              Conditioning
+                            </li>
                           </ul>
                         </div>
                       </div>
@@ -386,6 +552,7 @@
                   class="training__card-image"
                   src="assets/images/coach.jpg"
                   alt="Athlete training in a kickboxing gym"
+                  data-i18n-alt="training.beginnersImageAlt"
                   width="2652"
                   height="4000"
                   loading="lazy"
@@ -407,27 +574,40 @@
                       </span>
                     </div>
                     <div class="training__card-info">
-                      <p class="training__card-category">Start here</p>
+                      <p
+                        class="training__card-category"
+                        data-i18n="training.beginnersCategory"
+                      >
+                        Start here
+                      </p>
                       <h3
                         id="training-beginners-title"
                         class="training__card-title"
                       >
-                        Beginners
+                        <span data-i18n="training.beginnersTitle"
+                          >Beginners</span
+                        >
                       </h3>
                       <div class="training__card-details">
                         <div class="training__card-details-inner">
-                          <p class="training__card-description">
+                          <p
+                            class="training__card-description"
+                            data-i18n="training.beginnersDescription"
+                          >
                             Learn stance, guard and basic strikes step by step,
                             with coaching that meets you at your level.
                           </p>
                           <ul
                             class="training__card-tags"
                             aria-label="Beginner fundamentals"
+                            data-i18n-aria="training.beginnerFundamentals"
                           >
-                            <li>Stance</li>
-                            <li>Balance</li>
-                            <li>Fundamentals</li>
-                            <li>Confidence</li>
+                            <li data-i18n="training.stance">Stance</li>
+                            <li data-i18n="training.balance">Balance</li>
+                            <li data-i18n="training.fundamentals">
+                              Fundamentals
+                            </li>
+                            <li data-i18n="training.confidence">Confidence</li>
                           </ul>
                         </div>
                       </div>
@@ -444,6 +624,7 @@
                   class="training__card-image"
                   src="assets/images/1.jpg"
                   alt="Athlete practicing kickboxing in a gym"
+                  data-i18n-alt="training.youthImageAlt"
                   width="6000"
                   height="4000"
                   loading="lazy"
@@ -465,16 +646,26 @@
                       </span>
                     </div>
                     <div class="training__card-info">
-                      <p class="training__card-category">Young athletes</p>
+                      <p
+                        class="training__card-category"
+                        data-i18n="training.youthCategory"
+                      >
+                        Young athletes
+                      </p>
                       <h3
                         id="training-youth-title"
                         class="training__card-title"
                       >
-                        Youth training
+                        <span data-i18n="training.youthTitle"
+                          >Youth training</span
+                        >
                       </h3>
                       <div class="training__card-details">
                         <div class="training__card-details-inner">
-                          <p class="training__card-description">
+                          <p
+                            class="training__card-description"
+                            data-i18n="training.youthDescription"
+                          >
                             A supportive introduction to kickboxing that helps
                             young athletes build coordination, focus, confidence
                             and respect.
@@ -482,11 +673,14 @@
                           <ul
                             class="training__card-tags"
                             aria-label="Skills developed"
+                            data-i18n-aria="training.skillsDeveloped"
                           >
-                            <li>Coordination</li>
-                            <li>Focus</li>
-                            <li>Confidence</li>
-                            <li>Respect</li>
+                            <li data-i18n="training.coordination">
+                              Coordination
+                            </li>
+                            <li data-i18n="training.focus">Focus</li>
+                            <li data-i18n="training.confidence">Confidence</li>
+                            <li data-i18n="training.respect">Respect</li>
                           </ul>
                         </div>
                       </div>
@@ -500,12 +694,16 @@
             <p class="coach__eyebrow">
               <span class="coach__eyebrow-line" aria-hidden="true"></span>
               <span class="coach__eyebrow-number">(03)</span>
-              <span class="coach__eyebrow-title">THE COACH</span>
+              <span class="coach__eyebrow-title" data-i18n="coach.eyebrow"
+                >THE COACH</span
+              >
             </p>
             <h2 id="coach-heading" class="coach__heading">
-              <span class="coach__title">Coach</span>
+              <span class="coach__title" data-i18n="coach.title">Coach</span>
               <span class="coach__title-stack">
-                <span class="coach__accent-title"
+                <span
+                  class="coach__accent-title"
+                  data-i18n-html="coach.name"
                   >Igor Alexandrovich<span>.</span></span
                 >
               </span>
@@ -513,24 +711,35 @@
             <div class="coach__copy">
               <img
                 class="coach__image"
-                src="assets/images/coach-image.jpg"
+                src="assets/images/coach-image.webp"
                 alt="Kickboxer training in a gym"
+                data-i18n-alt="coach.imageAlt"
                 width="960"
                 height="1280"
                 loading="lazy"
                 decoding="async"
               />
               <div class="coach__content">
-                <p class="coach__description">
+                <p
+                  class="coach__description"
+                  data-i18n-html="coach.headCoach"
+                >
                   Head Coach — <span>KAMA</span> Kickboxing
                 </p>
                 <ul class="coach__list">
                   <li class="coach__list-item">
                     <div class="coach__list-item-heading">
                       <span class="coach__list-number">01</span>
-                      <span class="coach__list-item-title">Background</span>
+                      <span
+                        class="coach__list-item-title"
+                        data-i18n="coach.background"
+                        >Background</span
+                      >
                     </div>
-                    <p class="coach__list-item-description">
+                    <p
+                      class="coach__list-item-description"
+                      data-i18n="coach.backgroundDescription"
+                    >
                       Doing kickboxing since I was 4, various competitions and
                       tournaments
                     </p>
@@ -538,9 +747,16 @@
                   <li class="coach__list-item">
                     <div class="coach__list-item-heading">
                       <span class="coach__list-number">02</span>
-                      <span class="coach__list-item-title">Achievements</span>
+                      <span
+                        class="coach__list-item-title"
+                        data-i18n="coach.achievements"
+                        >Achievements</span
+                      >
                     </div>
-                    <p class="coach__list-item-description">
+                    <p
+                      class="coach__list-item-description"
+                      data-i18n="coach.achievementsDescription"
+                    >
                       Champion of Ukraine, silver medalist of Europe, and bronze
                       medalist of the world
                     </p>
@@ -548,11 +764,16 @@
                   <li class="coach__list-item">
                     <div class="coach__list-item-heading">
                       <span class="coach__list-number">03</span>
-                      <span class="coach__list-item-title"
+                      <span
+                        class="coach__list-item-title"
+                        data-i18n="coach.philosophy"
                         >Coaching philosophy</span
                       >
                     </div>
-                    <p class="coach__list-item-description">
+                    <p
+                      class="coach__list-item-description"
+                      data-i18n="coach.philosophyDescription"
+                    >
                       I believe in discipline, hard work, and consistency. My
                       goal is to help every athlete become stronger, more
                       confident, and better with every training session. I don't
@@ -560,7 +781,10 @@
                     </p>
                   </li>
                   <li class="coach__list-item coach__list-item--quote">
-                    <p class="coach__list-item-description">
+                    <p
+                      class="coach__list-item-description"
+                      data-i18n="coach.quote"
+                    >
                       "Hard work beats talent when talent doesn't work hard."
                     </p>
                   </li>
@@ -576,7 +800,11 @@
             <p class="philosophy__eyebrow">
               <span class="philosophy__eyebrow-line" aria-hidden="true"></span>
               <span class="philosophy__eyebrow-number">(04)</span>
-              <span class="philosophy__eyebrow-title">THE PHILOSOPHY</span>
+              <span
+                class="philosophy__eyebrow-title"
+                data-i18n="philosophy.eyebrow"
+                >THE PHILOSOPHY</span
+              >
             </p>
             <div class="philosophy__image-frame" aria-hidden="true">
               <img
@@ -625,29 +853,50 @@
               </svg>
             </div>
             <h2 id="philosophy-heading" class="philosophy__heading">
-              <span class="philosophy__title">Strength</span>
+              <span
+                class="philosophy__title"
+                data-i18n="philosophy.strength"
+                >Strength</span
+              >
               <span class="philosophy__title-stack">
-                <span class="philosophy__accent-title"
+                <span
+                  class="philosophy__accent-title"
+                  data-i18n-html="philosophy.isBuilt"
                   >Is built<span>.</span></span
                 >
               </span>
-              <span class="philosophy__title">Discipline</span>
+              <span
+                class="philosophy__title"
+                data-i18n="philosophy.discipline"
+                >Discipline</span
+              >
               <span class="philosophy__title-stack">
-                <span class="philosophy__accent-title"
+                <span
+                  class="philosophy__accent-title"
+                  data-i18n-html="philosophy.isEarned"
                   >Is earned<span>.</span></span
                 >
               </span>
             </h2>
             <div class="philosophy__footer">
-              <p class="philosophy__quote">
+              <p
+                class="philosophy__quote"
+                data-i18n="philosophy.quote"
+              >
                 Every round you finish is a promise kept to yourself.
               </p>
-              <ul class="philosophy__values" aria-label="Our values">
-                <li>Discipline</li>
-                <li>Strength</li>
-                <li>Precision</li>
-                <li>Respect</li>
-                <li>Determination</li>
+              <ul
+                class="philosophy__values"
+                aria-label="Our values"
+                data-i18n-aria="philosophy.values"
+              >
+                <li data-i18n="philosophy.valueDiscipline">Discipline</li>
+                <li data-i18n="philosophy.valueStrength">Strength</li>
+                <li data-i18n="philosophy.valuePrecision">Precision</li>
+                <li data-i18n="philosophy.valueRespect">Respect</li>
+                <li data-i18n="philosophy.valueDetermination">
+                  Determination
+                </li>
               </ul>
             </div>
           </section>
@@ -659,12 +908,20 @@
             <p class="schedule__eyebrow">
               <span class="schedule__eyebrow-line" aria-hidden="true"></span>
               <span class="schedule__eyebrow-number">(05)</span>
-              <span class="schedule__eyebrow-title">THE SCHEDULE</span>
+              <span
+                class="schedule__eyebrow-title"
+                data-i18n="schedule.eyebrow"
+                >THE SCHEDULE</span
+              >
             </p>
             <h2 id="schedule-heading" class="schedule__heading">
-              <span class="schedule__title">Show up</span>
+              <span class="schedule__title" data-i18n="schedule.showUp"
+                >Show up</span
+              >
               <span class="schedule__title-stack">
-                <span class="schedule__accent-title"
+                <span
+                  class="schedule__accent-title"
+                  data-i18n-html="schedule.everySaturday"
                   >Every <span>Saturday.</span></span
                 >
               </span>
@@ -672,6 +929,7 @@
             <div
               class="schedule__sessions"
               aria-label="Saturday training schedule"
+              data-i18n-aria="schedule.scheduleLabel"
             >
               <article class="schedule__session">
                 <div class="schedule__session-index" aria-hidden="true">01</div>
@@ -679,8 +937,18 @@
                   >17:00</time
                 >
                 <div class="schedule__session-info">
-                  <p class="schedule__session-label">Kids training</p>
-                  <h3 class="schedule__session-title">Children</h3>
+                  <p
+                    class="schedule__session-label"
+                    data-i18n="schedule.kidsTraining"
+                  >
+                    Kids training
+                  </p>
+                  <h3
+                    class="schedule__session-title"
+                    data-i18n="schedule.children"
+                  >
+                    Children
+                  </h3>
                 </div>
               </article>
               <article class="schedule__session">
@@ -689,8 +957,18 @@
                   >18:30</time
                 >
                 <div class="schedule__session-info">
-                  <p class="schedule__session-label">Kickboxing training</p>
-                  <h3 class="schedule__session-title">Teens &amp; Adults</h3>
+                  <p
+                    class="schedule__session-label"
+                    data-i18n="schedule.kickboxingTraining"
+                  >
+                    Kickboxing training
+                  </p>
+                  <h3
+                    class="schedule__session-title"
+                    data-i18n="schedule.teensAdults"
+                  >
+                    Teens &amp; Adults
+                  </h3>
                 </div>
               </article>
               <article class="schedule__session">
@@ -699,8 +977,18 @@
                   >20:00</time
                 >
                 <div class="schedule__session-info">
-                  <p class="schedule__session-label">Women's training</p>
-                  <h3 class="schedule__session-title">Women &amp; Girls</h3>
+                  <p
+                    class="schedule__session-label"
+                    data-i18n="schedule.womensTraining"
+                  >
+                    Women's training
+                  </p>
+                  <h3
+                    class="schedule__session-title"
+                    data-i18n="schedule.womenGirls"
+                  >
+                    Women &amp; Girls
+                  </h3>
                 </div>
               </article>
             </div>
@@ -709,12 +997,18 @@
             <p class="join__eyebrow">
               <span class="join__eyebrow-line" aria-hidden="true"></span>
               <span class="join__eyebrow-number">(06)</span>
-              <span class="join__eyebrow-title">Join KAMA KICKBOXING</span>
+              <span class="join__eyebrow-title" data-i18n="join.eyebrow"
+                >Join KAMA KICKBOXING</span
+              >
             </p>
             <h2 id="join-heading" class="join__heading">
-              <span class="join__title">Your next round</span>
+              <span class="join__title" data-i18n="join.nextRound"
+                >Your next round</span
+              >
               <span class="join__title-stack">
-                <span class="join__accent-title"
+                <span
+                  class="join__accent-title"
+                  data-i18n-html="join.startsHere"
                   >starts here<span>.</span></span
                 >
               </span>
@@ -729,10 +1023,14 @@
               decoding="async"
             />
             <div class="join__details">
-              <p class="join__location">
+              <p class="join__location" data-i18n="join.location">
                 Take the first step. Join KAMA Kickboxing.
               </p>
-              <a class="join__action-button" href="#contact">
+              <a
+                class="join__action-button"
+                href="#contact"
+                data-i18n="join.getInTouch"
+              >
                 Get in Touch
               </a>
             </div>
@@ -745,14 +1043,22 @@
             <p class="contact__eyebrow">
               <span class="contact__eyebrow-line" aria-hidden="true"></span>
               <span class="contact__eyebrow-number">(07)</span>
-              <span class="contact__eyebrow-title">Contact</span>
+              <span
+                class="contact__eyebrow-title"
+                data-i18n="contact.eyebrow"
+                >Contact</span
+              >
             </p>
             <h2 id="contact-heading" class="contact__heading">
-              <span class="contact__title"
+              <span
+                class="contact__title"
+                data-i18n="contact.questions"
                 >Questions before your first session?</span
               >
               <span class="contact__title-stack">
-                <span class="contact__accent-title">
+                <span
+                  class="contact__accent-title"
+                  data-i18n-html="contact.getInTouch"
                   Get in touch<span>.</span></span
                 >
               </span>
@@ -764,6 +1070,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Message us on Telegram"
+                data-i18n-aria="contact.telegramAria"
               >
                 <span class="contact__social-number" aria-hidden="true"
                   >01</span
@@ -777,7 +1084,9 @@
                 />
                 <span class="contact__social-copy">
                   <strong>Telegram</strong>
-                  <small>Click here to write</small>
+                  <small data-i18n="contact.telegramWrite"
+                    >Click here to write</small
+                  >
                 </span>
               </a>
               <a
@@ -786,6 +1095,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Message us on WhatsApp"
+                data-i18n-aria="contact.whatsappAria"
               >
                 <span class="contact__social-number" aria-hidden="true"
                   >02</span
@@ -799,7 +1109,9 @@
                 />
                 <span class="contact__social-copy">
                   <strong>WhatsApp</strong>
-                  <small>Click here to write</small>
+                  <small data-i18n="contact.whatsappWrite"
+                    >Click here to write</small
+                  >
                 </span>
               </a>
               <a
@@ -808,6 +1120,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Open Instagram"
+                data-i18n-aria="contact.instagramAria"
               >
                 <span class="contact__social-number" aria-hidden="true"
                   >03</span
@@ -821,13 +1134,20 @@
                 />
                 <span class="contact__social-copy">
                   <strong>Instagram</strong>
-                  <small>Follow the club</small>
+                  <small data-i18n="contact.instagramFollow"
+                    >Follow the club</small
+                  >
                 </span>
               </a>
             </div>
             <div class="contact__footer">
               <div class="contact__footer-column contact__footer-column--visit">
-                <h3 class="contact__footer-title">Visit</h3>
+                <h3
+                  class="contact__footer-title"
+                  data-i18n="contact.visit"
+                >
+                  Visit
+                </h3>
                 <div class="contact__visit-content">
                   <address class="contact__address">
                     <span>Tarweweg 1F</span>
@@ -839,7 +1159,7 @@
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      Open in Maps ↗
+                      <span data-i18n="contact.openMaps">Open in Maps ↗</span>
                     </a>
                   </address>
                   <div class="contact__map">
@@ -852,6 +1172,7 @@
                       loading="lazy"
                       referrerpolicy="strict-origin-when-cross-origin"
                       title="The Boxing Arena on Google Maps"
+                      data-i18n-title="contact.mapTitle"
                     ></iframe>
                     <a
                       class="contact__map-link"
@@ -859,14 +1180,20 @@
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="Open The Boxing Arena location in Google Maps"
+                      data-i18n-aria="contact.mapAria"
                     >
-                      Open map ↗
+                      <span data-i18n="contact.openMap">Open map ↗</span>
                     </a>
                   </div>
                 </div>
               </div>
               <div class="contact__footer-column">
-                <h3 class="contact__footer-title">Follow</h3>
+                <h3
+                  class="contact__footer-title"
+                  data-i18n="contact.follow"
+                >
+                  Follow
+                </h3>
                 <ul class="contact__footer-list">
                   <li>
                     <a
@@ -891,20 +1218,41 @@
               <nav
                 class="contact__footer-column"
                 aria-label="Footer navigation"
+                data-i18n-aria="contact.footerNav"
               >
-                <h3 class="contact__footer-title">Navigate</h3>
+                <h3
+                  class="contact__footer-title"
+                  data-i18n="contact.navigate"
+                >
+                  Navigate
+                </h3>
                 <ul class="contact__footer-list">
-                  <li><a href="#home">Home</a></li>
-                  <li><a href="#club">The Club</a></li>
-                  <li><a href="#training">Training</a></li>
-                  <li><a href="#coach">The Coach</a></li>
-                  <li><a href="#schedule">Schedule</a></li>
+                  <li>
+                    <a href="#home" data-i18n="contact.home">Home</a>
+                  </li>
+                  <li>
+                    <a href="#club" data-i18n="contact.club">The Club</a>
+                  </li>
+                  <li>
+                    <a href="#training" data-i18n="contact.training"
+                      >Training</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#coach" data-i18n="contact.coach">The Coach</a>
+                  </li>
+                  <li>
+                    <a href="#schedule" data-i18n="contact.schedule"
+                      >Schedule</a
+                    >
+                  </li>
                 </ul>
               </nav>
               <a
                 class="contact__back-link"
                 href="#home"
                 aria-label="Back to Home"
+                data-i18n-aria="contact.backHome"
               >
                 <span aria-hidden="true">↑</span>
               </a>
@@ -933,6 +1281,7 @@
       src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollSmoother.min.js"
       defer
     ></script>
+    <script src="js/translations.js" defer></script>
     <script src="js/header.js" defer></script>
     <script src="js/marquee.js" defer></script>
     <script src="js/philosophy.js" defer></script>

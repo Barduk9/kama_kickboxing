@@ -2,6 +2,13 @@ const header = document.querySelector(".header");
 const burger = document.querySelector(".header__menu-toggle");
 const menu = document.querySelector(".header__menu");
 const cursor = document.querySelector(".pointer-cursor");
+const getMenuLabels = () =>
+  document.documentElement.lang === "nl-NL"
+    ? { open: "Menu openen", close: "Menu sluiten" }
+    : document.documentElement.lang === "uk"
+      ? { open: "Відкрити меню", close: "Закрити меню" }
+    : { open: "Open menu", close: "Close menu" };
+let menuLabels = getMenuLabels();
 const prefersReducedMotion = window.matchMedia(
   "(prefers-reduced-motion: reduce)",
 ).matches;
@@ -71,7 +78,7 @@ burger.addEventListener("click", () => {
   burger.setAttribute("aria-expanded", isOpen);
   burger.setAttribute(
     "aria-label",
-    isOpen ? "Close menu" : "Open menu"
+    isOpen ? menuLabels.close : menuLabels.open,
   );
 });
 
@@ -79,7 +86,7 @@ menu.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", () => {
     menu.classList.remove("header__menu--open");
     burger.setAttribute("aria-expanded", "false");
-    burger.setAttribute("aria-label", "Open menu");
+    burger.setAttribute("aria-label", menuLabels.open);
     document.body.style.overflow = "";
   });
 });
@@ -88,9 +95,18 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && menu.classList.contains("header__menu--open")) {
     menu.classList.remove("header__menu--open");
     burger.setAttribute("aria-expanded", "false");
-    burger.setAttribute("aria-label", "Open menu");
+    burger.setAttribute("aria-label", menuLabels.open);
     document.body.style.overflow = "";
   }
+});
+
+document.addEventListener("kama-language-change", () => {
+  menuLabels = getMenuLabels();
+  const isOpen = menu.classList.contains("header__menu--open");
+  burger.setAttribute(
+    "aria-label",
+    isOpen ? menuLabels.close : menuLabels.open,
+  );
 });
 
 // smooth scroll

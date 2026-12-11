@@ -77,4 +77,37 @@ if (philosophy && philosophyLines.length === 4 && !philosophyReduceMotion) {
       0,
     );
   });
+
+  document.addEventListener("kama-language-change", () => {
+    const scrollTrigger = timeline.scrollTrigger;
+    const wasActive = scrollTrigger.isActive;
+    const progress = scrollTrigger.progress;
+
+    window.requestAnimationFrame(() => {
+      timeline.invalidate();
+      ScrollTrigger.refresh();
+
+      if (wasActive) {
+        const smoother = ScrollSmoother.get();
+        const scrollToProgress = () => {
+          const refreshedTrigger = timeline.scrollTrigger;
+          const targetScroll =
+            refreshedTrigger.start +
+            progress * (refreshedTrigger.end - refreshedTrigger.start);
+
+          if (smoother) {
+            smoother.scrollTo(targetScroll, true);
+          } else {
+            window.scrollTo(0, targetScroll);
+          }
+        };
+
+        scrollToProgress();
+        window.setTimeout(() => {
+          ScrollTrigger.refresh();
+          scrollToProgress();
+        }, 100);
+      }
+    });
+  });
 }

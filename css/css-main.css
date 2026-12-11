@@ -22,6 +22,23 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("../assets/fonts/DelaGothicOne-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../assets/fonts/NotoSans-VariableFont_wdth,wght.ttf")
+    format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 body {
   margin: 0;
   background-color: var(--bg-color);
@@ -168,6 +185,80 @@ a {
   --image-23: clamp(20rem, 46vw, 38rem);
   --image-24: clamp(22rem, 50vw, 42rem);
   --image-25: clamp(24rem, 55vw, 48rem);
+}
+
+html[lang="uk"] {
+  --font-anton: "Dela Gothic One";
+  --font-manrope: "Noto Sans";
+}
+
+html[lang="uk"] .club__title,
+html[lang="uk"] .training__title,
+html[lang="uk"] .coach__title,
+html[lang="uk"] .philosophy__title,
+html[lang="uk"] .schedule__title,
+html[lang="uk"] .join__title {
+  font-size: clamp(2.25rem, 9vw, 7.5rem);
+}
+
+html[lang="uk"] .club__accent-title,
+html[lang="uk"] .training__accent-title,
+html[lang="uk"] .philosophy__accent-title,
+html[lang="uk"] .schedule__accent-title,
+html[lang="uk"] .join__accent-title {
+  font-size: clamp(1.75rem, 8.5vw, 6.5rem);
+}
+
+html[lang="uk"] .coach__accent-title {
+  font-size: clamp(1.75rem, 7vw, 6.5rem);
+}
+
+html[lang="uk"] .contact__brand-title {
+  font-size: clamp(5rem, 20vw, 18rem);
+}
+
+html[lang="uk"] .contact__brand-accent-title {
+  font-size: clamp(4.5rem, 16vw, 9rem);
+}
+
+@media (max-width: 700px) {
+  html[lang="uk"] .club__title-stack,
+  html[lang="uk"] .training__title-stack,
+  html[lang="uk"] .coach__title-stack,
+  html[lang="uk"] .philosophy__title-stack,
+  html[lang="uk"] .schedule__title-stack,
+  html[lang="uk"] .join__title-stack {
+    padding-left: var(--space-3);
+  }
+
+  html[lang="uk"] .club__title,
+  html[lang="uk"] .training__title,
+  html[lang="uk"] .coach__title,
+  html[lang="uk"] .philosophy__title,
+  html[lang="uk"] .schedule__title,
+  html[lang="uk"] .join__title {
+    font-size: clamp(2rem, 9vw, 4.5rem);
+  }
+
+  html[lang="uk"] .club__accent-title,
+  html[lang="uk"] .training__accent-title,
+  html[lang="uk"] .philosophy__accent-title,
+  html[lang="uk"] .schedule__accent-title,
+  html[lang="uk"] .join__accent-title {
+    font-size: clamp(1.75rem, 6.5vw, 4.25rem);
+  }
+
+  html[lang="uk"] .coach__accent-title {
+    font-size: clamp(1.75rem, 6vw, 4rem);
+  }
+
+  html[lang="uk"] .contact__brand-title {
+    font-size: clamp(3.75rem, 23vw, 12rem);
+  }
+
+  html[lang="uk"] .contact__brand-accent-title {
+    font-size: clamp(2.75rem, 10vw, 5rem);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
