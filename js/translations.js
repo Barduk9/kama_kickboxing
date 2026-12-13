@@ -557,9 +557,6 @@
   const getStoredLanguage = () => {
     try {
       const storedLanguage = window.localStorage.getItem(storageKey);
-      if (storedLanguage === "uk") {
-        return "nl";
-      }
       return supportedLanguages.includes(storedLanguage) ? storedLanguage : "en";
     } catch (error) {
       console.warn("Language preference storage is unavailable.", error);

@@ -45,6 +45,11 @@ body {
   overflow-x: hidden;
 }
 
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 #smooth-wrapper {
   overflow: hidden;
 }
@@ -210,7 +215,15 @@ html[lang="uk"] .join__accent-title {
 }
 
 html[lang="uk"] .coach__accent-title {
-  font-size: clamp(1.75rem, 7vw, 6.5rem);
+  font-size: clamp(1.75rem, 6.5vw, 6rem);
+}
+
+html[lang="uk"] .training__card-title {
+  font-size: clamp(2.25rem, 3vw, 3.25rem);
+}
+
+html[lang="uk"] .schedule__session-time {
+  font-size: clamp(3.25rem, 6vw, 6.5rem);
 }
 
 html[lang="uk"] .contact__brand-title {
@@ -218,7 +231,7 @@ html[lang="uk"] .contact__brand-title {
 }
 
 html[lang="uk"] .contact__brand-accent-title {
-  font-size: clamp(4.5rem, 16vw, 9rem);
+  font-size: clamp(4.5rem, 15vw, 8.5rem);
 }
 
 @media (max-width: 700px) {
@@ -249,7 +262,15 @@ html[lang="uk"] .contact__brand-accent-title {
   }
 
   html[lang="uk"] .coach__accent-title {
-    font-size: clamp(1.75rem, 6vw, 4rem);
+    font-size: clamp(1.625rem, 6.7vw, 3.5rem);
+  }
+
+  html[lang="uk"] .training__card-title {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+  }
+
+  html[lang="uk"] .schedule__session-time {
+    font-size: clamp(2.25rem, 7vw, 4rem);
   }
 
   html[lang="uk"] .contact__brand-title {
@@ -257,7 +278,7 @@ html[lang="uk"] .contact__brand-accent-title {
   }
 
   html[lang="uk"] .contact__brand-accent-title {
-    font-size: clamp(2.75rem, 10vw, 5rem);
+    font-size: clamp(2.5rem, 9vw, 4.75rem);
   }
 }
 

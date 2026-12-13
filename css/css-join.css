@@ -176,6 +176,7 @@
     height: 100vh;
     height: 100svh;
     z-index: 0;
+    opacity: 0;
     object-fit: cover;
     object-position: 0% center;
   }
