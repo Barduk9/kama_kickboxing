@@ -78,14 +78,22 @@ if (philosophy && philosophyLines.length === 4 && !philosophyReduceMotion) {
     );
   });
 
+  const refreshTimeline = () => {
+    timeline.invalidate();
+    ScrollTrigger.refresh();
+  };
+
+  document.fonts?.ready.then(() => {
+    window.requestAnimationFrame(refreshTimeline);
+  });
+
   document.addEventListener("kama-language-change", () => {
     const scrollTrigger = timeline.scrollTrigger;
     const wasActive = scrollTrigger.isActive;
     const progress = scrollTrigger.progress;
 
     window.requestAnimationFrame(() => {
-      timeline.invalidate();
-      ScrollTrigger.refresh();
+      refreshTimeline();
 
       if (wasActive) {
         const smoother = ScrollSmoother.get();
